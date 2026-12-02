@@ -2,7 +2,7 @@
 name = "adoc"
 version = "2026.11.29"
 edition = "2024"
-rust-version = "1.100.0"
+rust-version = "1.100.1"
 license = "Apache-2.0"
 repository = "https://github.com/grahambrooks/adoc"
 description = "Rust command-line processor for the AsciiDoc Language specification"
